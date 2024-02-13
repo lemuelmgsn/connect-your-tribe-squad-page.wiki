@@ -1,10 +1,29 @@
 # Maandag 12-2
 
-Ontwerpen:
+## Analyseren:
 
+Ontwerp en maak een squadpage met Node en JSON.
+
+## Ontwerpen/schetsen:
+
+<img src="https://github.com/lemuelmgsn/connect-your-tribe-squad-page/assets/144004180/6496cdec-d9c8-488f-90da-118bce3df1ba)" width="400" height="400">
+
+<img src="https://github.com/lemuelmgsn/connect-your-tribe-squad-page/assets/144004180/bad8d412-52d4-4f68-8aab-f7007787a776)" width="400" height="400">
+
+Hierna heb ik van een van de schetsen een figma hi-fi schets gemaakt:
+
+<img src="https://github.com/lemuelmgsn/connect-your-tribe-squad-page/assets/144004180/8e40dba3-a449-47ee-a402-c5d41a6d90d6)" width="600" height="400">
 
 
 # Dinsdag 13-2
+
+## Ontwerpen:
+
+Ik was niet heel tevreden met de eerste figma design dus heb ik een nieuwe gemaakt:
+
+<img src="https://github.com/lemuelmgsn/connect-your-tribe-squad-page/assets/144004180/57be6643-1cf0-4ec2-9e56-797640e9eb7f)" width="800" height="400">
+
+Hierbij heb ik als idee dat als je op "avatar" klikt bij de filter dat er alleen mensen komen te staan die een avatar in de API hebben. Wanneer je dan over ze heen hover verandert hun kaartje naar de avatar img.
 
 # Woensdag 14-2
 
