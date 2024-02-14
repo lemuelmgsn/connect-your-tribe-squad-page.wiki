@@ -27,6 +27,12 @@ Hierbij heb ik als idee dat als je op "avatar" klikt bij de filter dat er alleen
 
 # Woensdag 14-2
 
+## Bouwen
+
+Deze dag heb ik een begin gemaakt van de website. Ik ben mobile first begonnen met een one-column lay-out en ik heb breakpoints gemaakt waarbij er dan 2,3,4 columns zijn. Hieronder staat mijn commit van de code.
+
+[Code](https://github.com/lemuelmgsn/connect-your-tribe-squad-page/commit/1e273c2b3210c6cf7b2cf45c1d6f0d4518aef0a2)
+
 # Donderdag 15-2
 
 # Vrijdag 16-2
