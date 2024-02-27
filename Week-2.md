@@ -35,12 +35,16 @@ Deze dag heb ik een begin gemaakt van de website. Ik ben mobile first begonnen m
 
 # Donderdag 15-2'
 
+## Bouwen
+
 Deze dag heb ik niet veel gedaan. Ik heb hier alle li's items op 1 lijntje gemaakt.
 
 [Code](https://github.com/lemuelmgsn/connect-your-tribe-squad-page/commit/b8fb83ab3258fd01b2389a75722f9908cfb4c790)
 
 
 # Vrijdag 16-2
+
+## Bouwen
 
 Deze dag heb ik de squadpage gefilterd op alleen klas 1E en heb ik de namen ook op alfabetische volgorde gesorteerd. Daarnaast heb ik voor alle personen hun avatars gebruikt als image en als ze die niet hadden heb ik ze een "anonymous" foto gegeven.
 
