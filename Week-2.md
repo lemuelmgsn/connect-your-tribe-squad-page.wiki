@@ -33,6 +33,15 @@ Deze dag heb ik een begin gemaakt van de website. Ik ben mobile first begonnen m
 
 [Code](https://github.com/lemuelmgsn/connect-your-tribe-squad-page/commit/1e273c2b3210c6cf7b2cf45c1d6f0d4518aef0a2)
 
-# Donderdag 15-2
+# Donderdag 15-2'
+
+Deze dag heb ik niet veel gedaan. Ik heb hier alle li's items op 1 lijntje gemaakt.
+
+[Code](https://github.com/lemuelmgsn/connect-your-tribe-squad-page/commit/b8fb83ab3258fd01b2389a75722f9908cfb4c790)
+
 
 # Vrijdag 16-2
+
+Deze dag heb ik de squadpage gefilterd op alleen klas 1E en heb ik de namen ook op alfabetische volgorde gesorteerd. Daarnaast heb ik voor alle personen hun avatars gebruikt als image en als ze die niet hadden heb ik ze een "anonymous" foto gegeven.
+
+[Code](https://github.com/lemuelmgsn/connect-your-tribe-squad-page/commit/2d2a281bb005fcc0095449ecb672aefea9a38847#diff-1569f6145cede5d8e6ae231f567225ca24c0ab22477a9b04595114471af3c90a)
