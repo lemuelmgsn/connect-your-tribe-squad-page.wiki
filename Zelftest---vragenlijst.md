@@ -1,6 +1,8 @@
  Noteer de vraag en geef jezelf punten.
  Het is een test voor jezelf, zodat je weet waar je staat na sprint 07.
 
+### Totaal: 51 pt
+
 1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt . **3pt**
 
 1. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt. **2pt**
